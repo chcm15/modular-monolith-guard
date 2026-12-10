@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eventos.Compartilhado\Eventos.Compartilhado.csproj" />
+  </ItemGroup>
+
+</Project>

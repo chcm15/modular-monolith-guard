@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Eventos.Catalogo\Eventos.Catalogo.csproj" />
+    <ProjectReference Include="..\..\src\Eventos.Inscricoes\Eventos.Inscricoes.csproj" />
+    <ProjectReference Include="..\..\src\Eventos.Notificacoes\Eventos.Notificacoes.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eventos.Inscricoes.Contratos\Eventos.Inscricoes.Contratos.csproj" />
+    <ProjectReference Include="..\Eventos.Catalogo.Contratos\Eventos.Catalogo.Contratos.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Eventos.Modulos.Tests" />
+  </ItemGroup>
+
+</Project>

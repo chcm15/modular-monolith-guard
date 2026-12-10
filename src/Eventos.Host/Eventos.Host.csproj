@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eventos.Catalogo\Eventos.Catalogo.csproj" />
+    <ProjectReference Include="..\Eventos.Inscricoes\Eventos.Inscricoes.csproj" />
+    <ProjectReference Include="..\Eventos.Notificacoes\Eventos.Notificacoes.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+  </ItemGroup>
+
+</Project>

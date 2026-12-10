@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Eventos.Catalogo.Contratos/Eventos.Catalogo.Contratos.csproj" />
+    <Project Path="src/Eventos.Catalogo/Eventos.Catalogo.csproj" />
+    <Project Path="src/Eventos.Compartilhado/Eventos.Compartilhado.csproj" />
+    <Project Path="src/Eventos.Host/Eventos.Host.csproj" />
+    <Project Path="src/Eventos.Inscricoes.Contratos/Eventos.Inscricoes.Contratos.csproj" />
+    <Project Path="src/Eventos.Inscricoes/Eventos.Inscricoes.csproj" />
+    <Project Path="src/Eventos.Notificacoes/Eventos.Notificacoes.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Eventos.Api.Tests/Eventos.Api.Tests.csproj" />
+    <Project Path="tests/Eventos.Arquitetura.Tests/Eventos.Arquitetura.Tests.csproj" />
+    <Project Path="tests/Eventos.Modulos.Tests/Eventos.Modulos.Tests.csproj" />
+  </Folder>
+</Solution>
